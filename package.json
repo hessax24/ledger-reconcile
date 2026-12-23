@@ -1,0 +1,17 @@
+{
+  "name": "ledger-reconcile",
+  "version": "0.1.0",
+  "description": "Checks a payment ledger against on-chain transfers",
+  "type": "module",
+  "private": true,
+  "bin": { "ledger-reconcile": "dist/src/cli.js" },
+  "engines": { "node": ">=22.13" },
+  "scripts": {
+    "build": "tsc",
+    "test": "tsc && node --test \"dist/test/*.test.js\""
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.0",
+    "typescript": "^5.9.0"
+  }
+}
